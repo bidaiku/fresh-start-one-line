@@ -13,3 +13,9 @@ python3 main.py
 ```
 
 It writes the entry line to `/output/entry.txt` and prints it.
+
+## Idea
+
+A fresh start rarely needs a grand plan. One small kindness to
+tomorrow morning — clothes laid out, a clear desk, an earlier alarm —
+compounds quietly, and momentum does the rest.
